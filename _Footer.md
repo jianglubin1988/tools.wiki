@@ -1,3 +1,3 @@
-author: jianglubin
-email: 291988889@qq.com
-tel: 13940598389
+* author: jianglubin
+* phone: 13940598389
+* e-mail: 291988889@qq.com

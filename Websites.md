@@ -1,4 +1,4 @@
-前端常用网址：（后期逐渐记录）
+## 前端常用网址：
 http://www.jq22.com/myhome                              
 jQuery插件库
 
@@ -18,7 +18,7 @@ http://www.jianshu.com/
 简书
 
 
-视频网站：
+## 视频网站：
 
 慕课网              
 http://www.imooc.com/
@@ -51,7 +51,7 @@ http://www.nowcoder.com/questionCenter
 牛客网 专业IT笔试面试备考平台
 
 
-CSS3:
+## CSS3:
 http://ianlunn.github.io/Hover/            
 Hover.css 是一套基于 CSS3 的鼠标悬停效果和动画，这些可以非常轻松的被应用到按钮、LOGO 以及图片等元素。所有这些效果都是只需要单一的标签，必要的时候使用 before 和 after 伪元素。因为使用了 CSS3 过渡、转换和动画效果，因此只支持 Chrome、Firefox 和 Safari 等现代浏览器。
 https://daneden.github.io/animate.css/?      
@@ -60,7 +60,7 @@ animate.css 是一个来自国外的 CSS3 动画库，它预设了抖动（shake
 图标下载：
 http://www.iconfont.cn/
 
-设计相关：
+## 设计相关：
 
 UI中国：http://www.ui.cn/
 

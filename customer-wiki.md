@@ -1,10 +1,7 @@
 前端常用网址：（后期逐渐记录）
 http://www.jq22.com/myhome                              jQuery插件库
-
 http://www.17sucai.com/space/25963.html          素材中国-17素材网
-
 http://www.dowebok.com/                                  主要是一些特效插件
-
 http://www.w3cplus.com/                                   w3cplus提供了大量的css,css3,sass,responsive,mobile等最新前端技术文章、demo及下载资源。
 http://www.yyyweb.com/                                   前端里专注于分享最前沿的Web开发技术，教程，资源和素材，是面向网站开发人员和设计师的学习交流平台。
 http://www.jianshu.com/                                    简书
